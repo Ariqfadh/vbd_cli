@@ -1,0 +1,44 @@
+{
+  "name": "test_platform",
+  "type": "PLATFORM",
+  "configuration": {
+    "description": "",
+    "xsa": "/home/ariqfadhh/Kuliah/research/icdesign/code/udahcapek/projects/test/output/xsa/test.xsa",
+    "xsaPathInPlatform": "test_platform/hw/test.xsa",
+    "emulationXsa": "",
+    "emulationXsaPathInPlatform": "",
+    "isCustomFSBL": false,
+    "fsblPath": "",
+    "pmufwElf": "",
+    "flow": "EMBEDDED",
+    "processorsMap": {
+      "microblaze_riscv_0": "microblaze_riscv"
+    },
+    "supportedOS": [
+      "standalone",
+      "linux"
+    ],
+    "supportedFamily": "fpga",
+    "stdGenHookList": [],
+    "componentType": "PLATFORM",
+    "domains": [
+      {
+        "name": "standalone_microblaze_riscv_0",
+        "displayName": "standalone_microblaze_riscv_0",
+        "processor": "microblaze_riscv_0",
+        "cpuType": "microblaze_riscv",
+        "cpuInstance": "microblaze_riscv_0",
+        "os": "standalone",
+        "appTemplate": "empty_application",
+        "isBootDomain": false,
+        "qemuData": "",
+        "qemuArgsFile": "",
+        "pmcQemuArgsFile": "",
+        "isBSPGenReq": false
+      }
+    ],
+    "emptyToolchainConfiguration": []
+  },
+  "useSysrootToolchain": false,
+  "templateFlow": "VITIS"
+}

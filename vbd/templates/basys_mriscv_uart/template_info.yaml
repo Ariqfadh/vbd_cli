@@ -1,0 +1,4 @@
+name: "MicroBlaze on Basys3"
+description: "MicroBlaze minimal dengan UART untuk Basys3 board"
+board: "Basys3 (xc7a35tcpg236-1)"
+tcl_script: "create_project.tcl"

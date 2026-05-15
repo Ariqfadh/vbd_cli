@@ -1,0 +1,110 @@
+
+****** Vitis Development Environment
+****** Vitis v2025.2 (64-bit)
+  **** SW Build 6295257 on 2025-11-13-01:29:14
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+Vitis Server started on port '42455'.
+Platform test_platform creation started.
+SDT generated successfully.
+[INFO]: Validating inputs
+[INFO]: Starting domain creation
+[INFO]: Generating Domain-specific DTS for microblaze_riscv_0
+[INFO]: Generating required metadata from domain specific DT
+[INFO]: Successfully created Domain at /home/ariqfadhh/Kuliah/research/icdesign/code/udahcapek/projects/test/output/vitis_ws/test_platform/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp
+Domain standalone_microblaze_riscv_0 added successfully.
+Platform creation finished successfully.
+Platform Quick Build initiated.
+Initiating build for the test_platform component.
+Generating Export directory
+Generated platform metadata for creating application(s) based on platform test_platform.
+Initiating build for the test_platform component.
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/ariqfadhh/Kuliah/research/icdesign/code/udahcapek/projects/test/output/vitis_ws/test_platform/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/libsrc/build_configs/gen_bsp
+[INFO]: Building BSP
+[INFO]: Copying headers and built archives
+[INFO]: Successfully built BSP. Generated libxil.a, libxilstandalone.a, libxiltimer.a
+[1/60] ========== BSP Build Information ==========
+Compiler PATH: /opt/Xilinx/2025.2/Vitis/gnu/riscv/lin/bin/riscv64-unknown-elf-gcc
+Compiler FLAGS:   -march=rv32i_zicsr_zifencei -mabi=ilp32 -DSDT  -MMD -MP  -specs=/home/ariqfadhh/Ku
+liah/research/icdesign/code/udahcapek/projects/test/output/vitis_ws/test_platform/microblaze_riscv_0
+/standalone_microblaze_riscv_0/bsp/Xilinx.spec -I/home/ariqfadhh/Kuliah/research/icdesign/code/udahc
+apek/projects/test/output/vitis_ws/test_platform/microblaze_riscv_0/standalone_microblaze_riscv_0/bs
+p/include  -O2 -g -ffunction-sections -fdata-sections -Wall -Wextra -fno-tree-loop-distribute-patter
+ns -DNDEBUG
+===========================================
+** The above flags are BSP level flags. Increase verbosity to see component specific flags **
+===========================================
+[2/60] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/common/xil_testcache.c.obj
+[3/60] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/common/xil_assert.c.obj
+[4/60] Building C object libsrc/uartlite/src/CMakeFiles/uartlite.dir/xuartlite_g.c.obj
+[5/60] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/common/xil_mem.c.obj
+[6/60] Building C object libsrc/uartlite/src/CMakeFiles/uartlite.dir/xuartlite_l.c.obj
+[7/60] Building C object libsrc/uartlite/src/CMakeFiles/uartlite.dir/xuartlite_stats.c.obj
+[8/60] Building C object libsrc/bram/src/CMakeFiles/bram.dir/xbram.c.obj
+[9/60] Building C object libsrc/bram/src/CMakeFiles/bram.dir/xbram_g.c.obj
+[10/60] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/common/outbyte.c.obj
+[11/60] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/common/xplatform_info.c.obj
+[12/60] Building C object libsrc/uartlite/src/CMakeFiles/uartlite.dir/xuartlite_selftest.c.obj
+[13/60] Building C object libsrc/uartlite/src/CMakeFiles/uartlite.dir/xuartlite_intr.c.obj
+[14/60] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/common/print.c.obj
+[15/60] Building C object libsrc/uartlite/src/CMakeFiles/uartlite.dir/xuartlite_sinit.c.obj
+[16/60] Building C object libsrc/bram/src/CMakeFiles/bram.dir/xbram_sinit.c.obj
+[17/60] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/common/xil_testmem.c.obj
+[18/60] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/common/xil_testio.c.obj
+[19/60] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/common/inbyte.c.obj
+[20/60] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/common/xpm_init.c.obj
+[21/60] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/xmicroblaze_riscv_g.c.obj
+/home/ariqfadhh/Kuliah/research/icdesign/code/udahcapek/projects/test/output/vitis_ws/test_platform/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/libsrc/standalone/src/xmicroblaze_riscv_g.c:25:18: warning: excess elements in struct initializer
+   25 |                  0,  /* i-cache-highaddr */
+      |                  ^
+/home/ariqfadhh/Kuliah/research/icdesign/code/udahcapek/projects/test/output/vitis_ws/test_platform/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/libsrc/standalone/src/xmicroblaze_riscv_g.c:25:18: note: (near initialization for 'XMicroblaze_RISCV_ConfigTable[0]')
+/home/ariqfadhh/Kuliah/research/icdesign/code/udahcapek/projects/test/output/vitis_ws/test_platform/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/libsrc/standalone/src/xmicroblaze_riscv_g.c:26:17: warning: excess elements in struct initializer
+   26 |                 0x0  /* reg */
+      |                 ^~~
+/home/ariqfadhh/Kuliah/research/icdesign/code/udahcapek/projects/test/output/vitis_ws/test_platform/microblaze_riscv_0/standalone_microblaze_riscv_0/bsp/libsrc/standalone/src/xmicroblaze_riscv_g.c:26:17: note: (near initialization for 'XMicroblaze_RISCV_ConfigTable[0]')
+[22/60] Building C object libsrc/bram/src/CMakeFiles/bram.dir/xbram_intr.c.obj
+[23/60] Building C object libsrc/uartlite/src/CMakeFiles/uartlite.dir/xuartlite.c.obj
+[24/60] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/riscv/errno.c.obj
+[25/60] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/riscv/riscv_interrupt_handler.c.obj
+[26/60] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/riscv/_exit.c.obj
+[27/60] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/common/xil_printf.c.obj
+[28/60] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/riscv/fcntl.c.obj
+[29/60] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/riscv/_open.c.obj
+[30/60] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/riscv/_sbrk.c.obj
+[31/60] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/riscv/close.c.obj
+[32/60] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/common/intr/xinterrupt_wrap.c.obj
+[33/60] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/riscv/read.c.obj
+[34/60] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/riscv/fstat.c.obj
+[35/60] Building ASM object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/riscv/riscv_scrub.S.obj
+[36/60] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/common/xil_util.c.obj
+[37/60] Building ASM object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/riscv/riscv_disable_interrupts.S.obj
+[38/60] Building ASM object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/riscv/riscv_enable_interrupts.S.obj
+[39/60] Linking C static library libsrc/uartlite/src/libuartlite.a
+[40/60] Building ASM object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/riscv/boot.S.obj
+[41/60] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/riscv/write.c.obj
+[42/60] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/riscv/xil_exception.c.obj
+[43/60] Building ASM object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/riscv/riscv_flush_dcache_range.S.obj
+[44/60] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/common/xil_sutil.c.obj
+[45/60] Building C object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/riscv/putnum.c.obj
+[46/60] Building ASM object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/riscv/riscv_flush_dcache.S.obj
+[47/60] Building ASM object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/riscv/riscv_flush_icache_range.S.obj
+[48/60] Building ASM object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/riscv/riscv_flush_icache.S.obj
+[49/60] Building C object libsrc/bram/src/CMakeFiles/bram.dir/xbram_selftest.c.obj
+[50/60] Building ASM object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/riscv/riscv_invalidate_dcache.S.obj
+[51/60] Building ASM object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/riscv/riscv_invalidate_dcache_range.S.obj
+[52/60] Building ASM object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/riscv/riscv_invalidate_icache_range.S.obj
+[53/60] Building ASM object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/riscv/riscv_invalidate_icache.S.obj
+[54/60] Building ASM object libsrc/standalone/src/CMakeFiles/xilstandalone.dir/riscv/trap_handler.S.obj
+[55/60] Linking C static library libsrc/bram/src/libbram.a
+[56/60] Building C object libsrc/xiltimer/src/CMakeFiles/xiltimer.dir/core/default_timer/microblaze_riscv_sleep.c.obj
+[57/60] Building C object libsrc/xiltimer/src/CMakeFiles/xiltimer.dir/xiltimer.c.obj
+[58/60] Linking C static library libsrc/standalone/src/libxilstandalone.a
+[59/60] Archiving C static library libsrc/build_configs/gen_bsp/libxil.a
+[60/60] Linking C static library libsrc/xiltimer/src/libxiltimer.a
+Generating Export directory
+Platform Build Finished successfully.
+Platform build completed successfully.
+Shutting down Vitis server running on port '42455'

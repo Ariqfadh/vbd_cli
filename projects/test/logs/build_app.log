@@ -1,0 +1,33 @@
+
+****** Vitis Development Environment
+****** Vitis v2025.2 (64-bit)
+  **** SW Build 6295257 on 2025-11-13-01:29:14
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+Vitis Server started on port '45595'.
+Initiating build for the test_app component.
+Command: bash -c unset CC CXX ;empyro build_app -s /home/ariqfadhh/Kuliah/research/icdesign/code/udahcapek/projects/test/output/vitis_ws/test_app/src -b /home/ariqfadhh/Kuliah/research/icdesign/code/udahcapek/projects/test/output/vitis_ws/test_app/build
+[INFO]: Starting Application build process
+[INFO]: Building Application
+[1/3] ==========Application Build Information ==========
+Compiler Flags:   -march=rv32i_zicsr_zifencei -mabi=ilp32 -DSDT  -MMD -MP  -specs=/home/ariqfadhh/Ku
+liah/research/icdesign/code/udahcapek/projects/test/output/vitis_ws/test_platform/export/test_platfo
+rm/sw/standalone_microblaze_riscv_0/Xilinx.spec -I/home/ariqfadhh/Kuliah/research/icdesign/code/udah
+capek/projects/test/output/vitis_ws/test_platform/export/test_platform/sw/standalone_microblaze_risc
+v_0/include -Wall -Wextra      -O0  -g3     -U__clang__  
+Linker Flags:   -Wl,--no-relax  -Wl,--gc-sections -march=rv32i_zicsr_zifencei      -Wl,-T -Wl,"/home
+/ariqfadhh/Kuliah/research/icdesign/code/udahcapek/projects/test/output/vitis_ws/test_app/src/lscrip
+t.ld" -L"/home/ariqfadhh/Kuliah/research/icdesign/code/udahcapek/projects/test/output/vitis_ws/test_
+app/src/" -L"/home/ariqfadhh/Kuliah/research/icdesign/code/udahcapek/projects/test/output/vitis_ws/t
+est_platform/export/test_platform/sw/standalone_microblaze_riscv_0/lib/" -L"/" -Wl,--start-group,-lx
+ilstandalone,-lxiltimer,-lgloss,-lxil,-lgcc,-lc -Wl,--end-group
+===========================================
+[2/3] Building C object CMakeFiles/test_app.elf.dir/main.c.obj
+[3/3] Linking C executable test_app.elf
+/opt/Xilinx/2025.2/gnu/riscv/lin/x86_64-oesdk-linux/usr/bin/riscv32-xilinx-elf/riscv32-xilinx-elf-ld.real: warning: test_app.elf has a LOAD segment with RWX permissions
+   text	   data	    bss	    dec	    hex	filename
+   8020	    324	   3576	  11920	   2e90	test_app.elf
+Build Finished successfully
+App build completed successfully.
+Shutting down Vitis server running on port '45595'

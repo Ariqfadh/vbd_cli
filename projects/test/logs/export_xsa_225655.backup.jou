@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Tue Apr 21 13:00:38 2026
+# Process ID         : 225655
+# Current directory  : /home/ariqfadhh/Kuliah/research/icdesign/code/udahcapek
+# Command line       : vivado -mode batch -source /tmp/tmpwz9x2jgy.tcl -log /home/ariqfadhh/Kuliah/research/icdesign/code/udahcapek/projects/test/logs/export_xsa.log -journal /home/ariqfadhh/Kuliah/research/icdesign/code/udahcapek/projects/test/logs/export_xsa.jou
+# Log file           : /home/ariqfadhh/Kuliah/research/icdesign/code/udahcapek/projects/test/logs/export_xsa.log
+# Journal file       : /home/ariqfadhh/Kuliah/research/icdesign/code/udahcapek/projects/test/logs/export_xsa.jou
+# Running On         : ariqfadhh
+# Platform           : Garuda
+# Operating System   : Garuda Linux Broadwing
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i5-13450HX
+# CPU Frequency      : 2562.667 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 16
+# Host memory        : 20655 MB
+# Swap memory        : 20654 MB
+# Total Virtual      : 41310 MB
+# Available Virtual  : 37124 MB
+#-----------------------------------------------------------
+source /tmp/tmpwz9x2jgy.tcl

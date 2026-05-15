@@ -1,0 +1,11 @@
+{
+  "projects": {
+    "test": {
+      "name": "test",
+      "path": "/home/ariqfadhh/Kuliah/research/icdesign/code/udahcapek/projects/test",
+      "env_file": "setenv.sh",
+      "env_file_relative": "setenv.sh",
+      "constraints": "/home/ariqfadhh/Kuliah/research/icdesign/code/udahcapek/projects/test/constraints.xdc"
+    }
+  }
+}

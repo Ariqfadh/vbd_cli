@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Tue Apr 21 12:42:24 2026
+# Process ID         : 122478
+# Current directory  : /home/ariqfadhh/Kuliah/research/icdesign/code/udahcapek/projects/test/vivado_project/test.runs/design_1_microblaze_riscv_0_0_synth_1
+# Command line       : vivado -log design_1_microblaze_riscv_0_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_microblaze_riscv_0_0.tcl
+# Log file           : /home/ariqfadhh/Kuliah/research/icdesign/code/udahcapek/projects/test/vivado_project/test.runs/design_1_microblaze_riscv_0_0_synth_1/design_1_microblaze_riscv_0_0.vds
+# Journal file       : /home/ariqfadhh/Kuliah/research/icdesign/code/udahcapek/projects/test/vivado_project/test.runs/design_1_microblaze_riscv_0_0_synth_1/vivado.jou
+# Running On         : ariqfadhh
+# Platform           : Garuda
+# Operating System   : Garuda Linux Broadwing
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i5-13450HX
+# CPU Frequency      : 800.345 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 16
+# Host memory        : 20655 MB
+# Swap memory        : 20654 MB
+# Total Virtual      : 41310 MB
+# Available Virtual  : 34652 MB
+#-----------------------------------------------------------
+source design_1_microblaze_riscv_0_0.tcl -notrace
